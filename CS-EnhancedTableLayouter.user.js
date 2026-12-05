@@ -136,6 +136,17 @@ We use hardcoded IDs instead of just index within the page so that the addition 
 				},
 			]
 			break;
+        case 2121: //SCPG1
+        case 2123: //SCPG2
+        case 2124: //SCPG3
+        case 2125: //SCPG4
+        case 1907: //SCPG5
+            groups = [{
+                tables: tables,
+                groupStart: 2,
+                groupEnd: 6,
+            }]
+            break;
 		case 2363: //Arcaea (Mobile)
 			groups = [
 				{
