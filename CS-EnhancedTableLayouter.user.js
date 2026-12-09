@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name		CS-EnhancedTableLayouter
-// @version		1.1.9b
+// @version		1.1.9c
 // @description	Allow two dimensional score tables in Cyberscore games. Based on Kyu's CS-TableLayouter for Pokemon Snap
 // @author		Sellyme
 // @match		https://cyberscore.me.uk/game*/118
@@ -99,8 +99,8 @@ We use hardcoded IDs instead of just index within the page so that the addition 
 		case 1550: //Pokémon Rumble World
 			groups = [{
 				tables: tables,
-				groupStart: 1,
-				groupEnd: tables.length,
+				groupStart: 2,
+				groupEnd: 5,
 				tableID: 1,
 			}]
 			break;
