@@ -99,8 +99,8 @@ We use hardcoded IDs instead of just index within the page so that the addition 
 		case 1550: //Pokémon Rumble World
 			groups = [{
 				tables: tables,
-				groupStart: 1,
-				groupEnd: tables.length,
+				groupStart: 2,
+				groupEnd: 5,
 				tableID: 1,
 			}]
 			break;
