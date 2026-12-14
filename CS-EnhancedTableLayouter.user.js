@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name		CS-EnhancedTableLayouter
-// @version		1.1.9d
+// @version		1.1.9e
 // @description	Allow two dimensional score tables in Cyberscore games. Based on Kyu's CS-TableLayouter for Pokemon Snap
 // @author		Sellyme
 // @match		https://cyberscore.me.uk/game*/118
@@ -443,10 +443,10 @@ We use hardcoded IDs instead of just index within the page so that the addition 
 			let groupName = tables[i].children[0].children[1].innerText;
 			//for games with long/redundant group names, shorten them
 			if (gameNum==2006) { //Pokemon Go
-				groupName = groupName.replace("Gigantamax Pokédex – ")
-				groupName = groupName.replace("Mega Pokédex – ")
-				groupName = groupName.replace("Pokédex – ");
-				groupName = groupName.replace("Info – ")
+				groupName = groupName.replace("Gigantamax Pokédex – ","")
+				groupName = groupName.replace("Mega Pokédex – ","")
+				groupName = groupName.replace("Pokédex – ","");
+				groupName = groupName.replace("Info – ","")
 			} else if (gameNum==2363 || gameNum==2802) { //Arcaea
 				groupName = groupName.replace("Song Packs – ","");
 				groupName = groupName.replace(" Controls","");
