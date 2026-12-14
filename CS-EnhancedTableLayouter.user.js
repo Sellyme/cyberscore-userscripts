@@ -447,6 +447,7 @@ We use hardcoded IDs instead of just index within the page so that the addition 
 				groupName = groupName.replace("Mega Pokédex – ","")
 				groupName = groupName.replace("Pokédex – ","");
 				groupName = groupName.replace("Info – ","")
+				groupName = groupName.replace("Caught – ","")
 			} else if (gameNum==2363 || gameNum==2802) { //Arcaea
 				groupName = groupName.replace("Song Packs – ","");
 				groupName = groupName.replace(" Controls","");
